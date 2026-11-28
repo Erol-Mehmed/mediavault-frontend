@@ -1,7 +1,17 @@
+import {
+  CategoriesSection,
+  DiscoverySection,
+  FeaturedSection,
+  HeroSection,
+} from '@/features/landing/components';
+
 export default function Home() {
   return (
-    <div>
-      <main></main>
-    </div>
+    <>
+      {/*<HeroSection />*/}
+      {/*<FeaturedSection />*/}
+      {/*<CategoriesSection />*/}
+      {/*<DiscoverySection />*/}
+    </>
   );
 }

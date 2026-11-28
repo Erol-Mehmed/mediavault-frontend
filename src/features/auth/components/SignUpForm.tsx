@@ -5,7 +5,7 @@ import { authService } from '@/features/auth/authService';
 import { redirect } from 'next/navigation';
 import AuthBtn from './AuthBtn';
 import { InputField } from '@/shared/components';
-import { EyeIcon } from '@/shared/components/ui/icons';
+import { EyeIcon } from '@/shared/components/ui';
 import { useForm } from 'react-hook-form';
 import { signUpSchema, SignUpFormValues } from '../schemas/signup.schema';
 import { zodResolver } from '@hookform/resolvers/zod';

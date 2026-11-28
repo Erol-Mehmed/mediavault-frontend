@@ -10,7 +10,7 @@ import {
   resetPasswordSchema,
   ResetPasswordFormValues,
 } from '@/features/auth/schemas/resetPassword.schema';
-import { EyeIcon } from '@/shared/components/ui/icons';
+import { EyeIcon } from '@/shared/components/ui';
 import { useSearchParams } from 'next/navigation';
 
 export default function ResetPasswordForm() {
