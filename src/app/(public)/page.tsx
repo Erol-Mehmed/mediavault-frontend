@@ -8,7 +8,7 @@ import {
 export default function Home() {
   return (
     <>
-      {/*<HeroSection />*/}
+      <HeroSection />
       {/*<FeaturedSection />*/}
       {/*<CategoriesSection />*/}
       {/*<DiscoverySection />*/}

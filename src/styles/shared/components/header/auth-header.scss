@@ -3,11 +3,12 @@
 
 .auth-header {
   position: absolute;
-  top: 1.2%;
+  top: var(--space-18);
   left: 50%;
   transform: translate(-50%);
 
-  width: 70%;
+  width: calc(100% - 48px);
+  max-width: 1282px;
   display: flex;
   padding: var(--space-12);
   justify-content: space-between;

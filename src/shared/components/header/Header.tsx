@@ -15,23 +15,17 @@ export default function Header() {
 
   return (
     <header className="header">
-      <div className="container">
-        <div className="header__inner col-12">
-          <Logo />
+      <Logo />
 
-          <nav className="nav">
-            {user ? <AuthenticatedNavigation /> : <GuestNavigationMid />}
-          </nav>
+      <nav className="nav">
+        {user ? <AuthenticatedNavigation /> : <GuestNavigationMid />}
+      </nav>
 
-          {user ? (
-            <span className="badge">
-              {user.is_premium ? 'Premium' : 'Free'}
-            </span>
-          ) : (
-            <GuestNavigationRight />
-          )}
-        </div>
-      </div>
+      {user ? (
+        <span className="badge">{user.is_premium ? 'Premium' : 'Free'}</span>
+      ) : (
+        <GuestNavigationRight />
+      )}
     </header>
   );
 }

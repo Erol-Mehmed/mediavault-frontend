@@ -2,6 +2,7 @@
 @use './reset';
 @use './grid';
 @use 'features/auth' as *;
+@use 'features/landing' as *;
 @use 'shared/components/header' as *;
 @use 'shared/components/ui' as *;
 
