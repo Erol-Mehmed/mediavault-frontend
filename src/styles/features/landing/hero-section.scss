@@ -1,3 +1,5 @@
+@use '../../variables/radius' as *;
+
 .hero-section {
   position: relative;
   min-height: 100vh;
@@ -59,6 +61,31 @@
     .buttons-container {
       display: flex;
       gap: var(--space-16);
+
+      .gradient-btn {
+        display: flex;
+        justify-content: center;
+        width: 209px;
+        min-height: 58px;
+        padding: 17px var(--space-40);
+        border-radius: $radius-8;
+        font-size: var(--font-md);
+        line-height: 24px;
+      }
+    }
+
+    .info {
+      display: flex;
+      align-items: center;
+
+      p:not(:last-child)::after {
+        content: '';
+        display: inline-block;
+        width: 3px;
+        height: 20px;
+        margin: 0 var(--space-16);
+        background-color: var(--accent);
+      }
     }
   }
 }

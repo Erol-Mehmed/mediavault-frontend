@@ -24,6 +24,12 @@ export default function HeroSection() {
           <GradientBtn linkText="Start Free Today" href="/signup" />
           <OutlineBtn linkText="Discover" href="/discover" />
         </div>
+
+        <div className="info">
+          <p>Free Forever</p>
+          <p>Sync Everywhere</p>
+          <p>No Credit Card</p>
+        </div>
       </div>
     </div>
   );
