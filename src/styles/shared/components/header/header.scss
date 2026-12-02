@@ -6,6 +6,7 @@
   top: var(--space-18);
   left: 50%;
   transform: translate(-50%);
+  z-index: 10;
 
   width: calc(100% - 48px);
   max-width: 1282px;

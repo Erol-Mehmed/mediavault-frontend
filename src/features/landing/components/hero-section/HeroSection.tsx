@@ -1,11 +1,28 @@
+import { GradientBtn, OutlineBtn } from '@/shared/components';
+
 export default function HeroSection() {
   return (
     <div className="hero-section">
       <div className="hero-content">
         <div className="eyebrow-container">
-          <span className="horizontal-divider" />
+          <div className="horizontal-divider" />
 
           <p className="text">YOUR ENTERTAINMENT UNIVERSE</p>
+        </div>
+
+        <h1>
+          Track. Discover. Organize{' '}
+          <span className="color-span">Everything</span> You Watch.
+        </h1>
+
+        <p className="subtitle">
+          Movies, TV shows, anime, games & documentaries. All in one beautiful
+          space built for true fans.
+        </p>
+
+        <div className="buttons-container">
+          <GradientBtn linkText="Start Free Today" href="/signup" />
+          <OutlineBtn linkText="Discover" href="/discover" />
         </div>
       </div>
     </div>

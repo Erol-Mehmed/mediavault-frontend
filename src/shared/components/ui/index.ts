@@ -1,3 +1,3 @@
 export { default as InputField } from './InputField';
-export { GradientBtn } from './buttons';
+export { GradientBtn, OutlineBtn } from './buttons';
 export { ArrowIcon, EyeIcon } from './icons';
