@@ -1,4 +1,5 @@
 import { GradientBtn, OutlineBtn } from '@/shared/components';
+import Image from 'next/image';
 
 export default function HeroSection() {
   return (
@@ -29,6 +30,19 @@ export default function HeroSection() {
           <p>Free Forever</p>
           <p>Sync Everywhere</p>
           <p>No Credit Card</p>
+        </div>
+
+        <div className="ratings">
+          <Image
+            src="/images/landing/hero-ratings.png"
+            alt="Hero ratings image."
+            width={124}
+            height={40}
+          />
+
+          <div className="dynamics-container">
+
+          </div>
         </div>
       </div>
     </div>

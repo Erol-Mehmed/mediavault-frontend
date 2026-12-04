@@ -78,6 +78,12 @@
       display: flex;
       align-items: center;
 
+      p {
+        font-size: var(--font-sm);
+        line-height: 16px;
+        color: var(--text-secondary);
+      }
+
       p:not(:last-child)::after {
         content: '';
         display: inline-block;
@@ -85,6 +91,7 @@
         height: 20px;
         margin: 0 var(--space-16);
         background-color: var(--accent);
+        vertical-align: middle;
       }
     }
   }
