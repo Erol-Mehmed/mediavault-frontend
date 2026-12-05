@@ -1,5 +1,6 @@
 import { GradientBtn, OutlineBtn } from '@/shared/components';
 import Image from 'next/image';
+import RatingStars from '@/shared/components/ui/RatingStars';
 
 export default function HeroSection() {
   return (
@@ -41,7 +42,11 @@ export default function HeroSection() {
           />
 
           <div className="dynamics-container">
+            <RatingStars rating={3.3} variant="yellow" />
 
+            <p className="text">
+              4.9/5 rating <span>from 2M+ lovers</span>
+            </p>
           </div>
         </div>
       </div>

@@ -1,0 +1,51 @@
+.rating-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  .rating-star {
+    position: relative;
+    display: inline-flex;
+    flex-shrink: 0;
+    width: var(--star-size);
+    height: calc(var(--star-size) * 0.95);
+
+    > svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .rating-star-empty {
+    fill: var(--star-empty-color);
+  }
+
+  .rating-star-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    overflow: hidden;
+
+    svg {
+      display: block;
+      width: var(--star-size);
+      height: 100%;
+      max-width: none;
+
+      path {
+        fill: var(--star-fill-color);
+      }
+    }
+  }
+
+  &.yellow {
+    --star-fill-color: #EAB308;
+    --star-empty-color: rgba(234, 179, 8, 0.2);
+  }
+
+  &.purple {
+    --star-fill-color: var(--secondary);
+    --star-empty-color: rgba(210, 187, 255, 0.2);
+  }
+}

@@ -12,7 +12,7 @@
     position: absolute;
     width: 100%;
     max-width: 592px;
-    top: 30%;
+    top: 38%;
     left: 5.56%;
     transform: translateY(-50%);
     display: flex;
@@ -92,6 +92,23 @@
         margin: 0 var(--space-16);
         background-color: var(--accent);
         vertical-align: middle;
+      }
+    }
+
+    .ratings {
+      display: flex;
+      gap: var(--space-16);
+      margin-top: var(--space-24);
+
+      .text {
+        font-weight: var(--font-bold);
+        font-size: var(--font-xs);
+        line-height: 16px;
+        letter-spacing: 0;
+
+        span {
+          color: var(--text-secondary);
+        }
       }
     }
   }

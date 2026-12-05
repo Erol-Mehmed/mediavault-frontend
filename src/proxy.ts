@@ -3,9 +3,7 @@ import { NextRequest, NextResponse } from 'next/server';
 export function proxy(request: NextRequest) {
   const refreshToken = request.cookies.get('refresh_token')?.value;
   const isAuthPage = request.nextUrl.pathname.startsWith('/login');
-  const isProtectedRoute =
-    request.nextUrl.pathname.startsWith('/account') ||
-    request.nextUrl.pathname.startsWith('/media');
+  const isProtectedRoute = request.nextUrl.pathname.startsWith('/media');
 
   // No refresh token -> block protected routes
   if (!refreshToken && isProtectedRoute) {
