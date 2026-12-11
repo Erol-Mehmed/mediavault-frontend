@@ -5,7 +5,8 @@ import {
   LoginRequest,
   LoginResponse,
   SignUpRequest,
-  SignUpResponse, ResetPasswordRequest,
+  SignUpResponse,
+  ResetPasswordRequest,
 } from './authTypes';
 
 export const authService = {
@@ -22,9 +23,7 @@ export const authService = {
   async logout() {
     await api.post('/auth/logout');
   },
-  async forgotPassword(
-    data: ForgotPasswordRequest,
-  ): Promise<MessageResponse> {
+  async forgotPassword(data: ForgotPasswordRequest): Promise<MessageResponse> {
     const response = await api.post('/auth/forgot-password', data);
 
     return response.data;

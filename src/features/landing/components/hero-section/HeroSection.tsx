@@ -1,8 +1,11 @@
 import { GradientBtn, OutlineBtn } from '@/shared/components';
 import Image from 'next/image';
 import RatingStars from '@/shared/components/ui/RatingStars';
+import { appReviewsService } from '@/features/app-reviews/appReviewsService';
 
-export default function HeroSection() {
+export default async function HeroSection() {
+  const ratingData = await appReviewsService.getOverallRating();
+
   return (
     <div className="hero-section">
       <div className="hero-content">
@@ -42,10 +45,11 @@ export default function HeroSection() {
           />
 
           <div className="dynamics-container">
-            <RatingStars rating={3.3} variant="yellow" />
+            <RatingStars rating={ratingData.average_rating} variant="yellow" />
 
             <p className="text">
-              4.9/5 rating <span>from 2M+ lovers</span>
+              {ratingData.average_rating}/5 rating{' '}
+              <span>from {ratingData.review_count} lovers</span>
             </p>
           </div>
         </div>
