@@ -1,0 +1,36 @@
+.hero-stats {
+  display: flex;
+  justify-content: space-between;
+
+  width: 1281px;
+  height: 133px;
+  padding: 33px 57px;
+
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+
+  border: 1px solid var(--muted-purple);
+  border-radius: 12px;
+  box-shadow: 0 0 41.72px 8.49px #8B5CF614;
+  backdrop-filter: blur(41.72px);
+
+  .media-container {
+    display: flex;
+    gap: var(--space-8);
+
+    .type {
+      font-size: var(--font-lg);
+      line-height: 28px;
+      letter-spacing: 0;
+    }
+
+    .count {
+      font-weight: var(--font-medium);
+      font-size: var(--font-xl);
+      line-height: 30px;
+      letter-spacing: -0.32px;
+    }
+  }
+}

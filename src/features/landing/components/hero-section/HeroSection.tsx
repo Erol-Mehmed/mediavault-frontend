@@ -2,6 +2,7 @@ import { GradientBtn, OutlineBtn } from '@/shared/components';
 import Image from 'next/image';
 import RatingStars from '@/shared/components/ui/RatingStars';
 import { appReviewsService } from '@/features/app-reviews/appReviewsService';
+import HeroStats from '@/features/landing/components/hero-section/HeroStats';
 
 export default async function HeroSection() {
   const ratingData = await appReviewsService.getOverallRating();
@@ -54,6 +55,8 @@ export default async function HeroSection() {
           </div>
         </div>
       </div>
+
+      <HeroStats />
     </div>
   );
 }
