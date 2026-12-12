@@ -38,7 +38,7 @@ export default async function HeroStats() {
 
       <div className="media-container">
         <Image
-          src="/images/landing/documentaries.png"
+          src="/images/landing/books.png"
           alt="Books image."
           width={60}
           height={67}
@@ -68,7 +68,7 @@ export default async function HeroStats() {
 
       <div className="media-container">
         <Image
-          src="/images/landing/anime.png"
+          src="/images/landing/comics.png"
           alt="Comics image."
           width={60}
           height={67}
