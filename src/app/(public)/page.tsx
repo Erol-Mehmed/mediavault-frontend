@@ -7,11 +7,11 @@ import {
 
 export default function Home() {
   return (
-    <>
+    <div className="landing-page">
       <HeroSection />
-      {/*<FeaturedSection />*/}
+      <FeaturedSection />
       {/*<CategoriesSection />*/}
       {/*<DiscoverySection />*/}
-    </>
+    </div>
   );
 }

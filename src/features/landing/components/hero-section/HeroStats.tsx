@@ -35,7 +35,7 @@ export default async function HeroStats() {
     },
   };
 
-  const mediaTypes: MediaType[] = ['movie', 'tv', 'book', 'comic', 'game'];
+  const mediaTypes: MediaType[] = ['movie', 'tv', 'game', 'book', 'comic'];
   const mediaStats = mediaTypes.map((mediaType) => {
     const config = mediaConfig[mediaType];
     const stat = statsData.find((item) => item.media_type === mediaType);
@@ -48,24 +48,23 @@ export default async function HeroStats() {
     };
   });
 
-  // console.log('test>>> ', statsData, mediaStats);
-
   return (
     <div className="hero-stats">
-      <div className="media-container">
-        <Image
-          src="/images/landing/movies.png"
-          alt="Movies image."
-          width={60}
-          height={67}
-        />
+      {mediaStats.map((stat) => (
+        <div className="media-container" key={stat.media_type}>
+          <Image
+            src={stat.image}
+            alt={`${stat.label} image.`}
+            width={60}
+            height={67}
+          />
 
-        <div className="type-count">
-          <p className="type">Movies</p>
-
-          <p className="count">86k+</p>
+          <div className="type-count">
+            <p className="type">{stat.label}</p>
+            <p className="count">{stat.count}</p>
+          </div>
         </div>
-      </div>
+      ))}
     </div>
   );
 }

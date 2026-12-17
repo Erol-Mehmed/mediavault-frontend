@@ -28,5 +28,11 @@ body {
 
   .main {
     flex: 1;
+
+    .landing-page {
+      display: flex;
+      flex-direction: column;
+      gap: 70px;
+    }
   }
 }

@@ -9,54 +9,59 @@ export default async function HeroSection() {
 
   return (
     <div className="hero-section">
-      <div className="hero-content">
-        <div className="eyebrow-container">
-          <div className="horizontal-divider" />
+      <div className="container hero-container">
+        <div className="hero-content">
+          <div className="eyebrow-container">
+            <div className="horizontal-divider" />
 
-          <p className="text">YOUR ENTERTAINMENT UNIVERSE</p>
-        </div>
+            <p className="text">YOUR ENTERTAINMENT UNIVERSE</p>
+          </div>
 
-        <h1>
-          Track. Discover. Organize{' '}
-          <span className="color-span">Everything</span> You Watch.
-        </h1>
+          <h1>
+            Track. Discover. Organize{' '}
+            <span className="color-span">Everything</span> You Watch.
+          </h1>
 
-        <p className="subtitle">
-          Movies, TV shows, anime, games & documentaries. All in one beautiful
-          space built for true fans.
-        </p>
+          <p className="subtitle">
+            Movies, TV shows, anime, games & documentaries. All in one beautiful
+            space built for true fans.
+          </p>
 
-        <div className="buttons-container">
-          <GradientBtn linkText="Start Free Today" href="/signup" />
-          <OutlineBtn linkText="Discover" href="/discover" />
-        </div>
+          <div className="buttons-container">
+            <GradientBtn linkText="Start Free Today" href="/signup" />
+            <OutlineBtn linkText="Discover" href="/discover" />
+          </div>
 
-        <div className="info">
-          <p>Free Forever</p>
-          <p>Sync Everywhere</p>
-          <p>No Credit Card</p>
-        </div>
+          <div className="info">
+            <p>Free Forever</p>
+            <p>Sync Everywhere</p>
+            <p>No Credit Card</p>
+          </div>
 
-        <div className="ratings">
-          <Image
-            src="/images/landing/hero-ratings.png"
-            alt="Hero ratings image."
-            width={124}
-            height={40}
-          />
+          <div className="ratings">
+            <Image
+              src="/images/landing/hero-ratings.png"
+              alt="Hero ratings image."
+              width={124}
+              height={40}
+            />
 
-          <div className="dynamics-container">
-            <RatingStars rating={ratingData.average_rating} variant="yellow" />
+            <div className="dynamics-container">
+              <RatingStars
+                rating={ratingData.average_rating}
+                variant="yellow"
+              />
 
-            <p className="text">
-              {ratingData.average_rating}/5 rating{' '}
-              <span>from {ratingData.review_count} lovers</span>
-            </p>
+              <p className="text">
+                {ratingData.average_rating}/5 rating{' '}
+                <span>from {ratingData.review_count} lovers</span>
+              </p>
+            </div>
           </div>
         </div>
-      </div>
 
-      <HeroStats />
+        <HeroStats />
+      </div>
     </div>
   );
 }
