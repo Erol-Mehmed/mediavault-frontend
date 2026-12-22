@@ -1,9 +1,23 @@
 import Link from 'next/link';
 import React from 'react';
+import MediaImage from '@/shared/components/ui/MediaImage';
+import type { MediaType } from '@/shared/types/media-type.type';
 
-export default function FeaturedSection() {
+interface FeaturedMediaItem {
+  title: string;
+  poster_url?: string | null;
+  backdrop_url?: string | null;
+}
+
+interface FeaturedSectionProps {
+  featuredMedia: Record<MediaType, FeaturedMediaItem>;
+}
+
+export default function FeaturedSection({
+  featuredMedia,
+}: FeaturedSectionProps) {
   return (
-    <div className="featured-section col-12">
+    <section className="featured-section">
       <div className="container">
         <div className="row featured-section__header">
           <div className="left-side">
@@ -45,12 +59,58 @@ export default function FeaturedSection() {
           </Link>
         </div>
 
-        <div className="row featured-section__content">
-          <div className="col-5 left-side">
-            <div className="image image-large"></div>
-          </div>
-        </div>
+        {/*<div className="featured-section__content">*/}
+        {/*  <article className="featured-card featured-card--movie">*/}
+        {/*    <MediaImage*/}
+        {/*      mediaType="movie"*/}
+        {/*      posterUrl={featuredMedia.movie.poster_url}*/}
+        {/*      backdropUrl={featuredMedia.movie.backdrop_url}*/}
+        {/*      variant="poster"*/}
+        {/*      alt={featuredMedia.movie.title}*/}
+        {/*    />*/}
+        {/*  </article>*/}
+
+        {/*  <article className="featured-card featured-card--tv">*/}
+        {/*    <MediaImage*/}
+        {/*      mediaType="tv"*/}
+        {/*      posterUrl={featuredMedia.tv.poster_url}*/}
+        {/*      backdropUrl={featuredMedia.tv.backdrop_url}*/}
+        {/*      variant="backdrop"*/}
+        {/*      alt={featuredMedia.tv.title}*/}
+        {/*    />*/}
+        {/*  </article>*/}
+
+        {/*  <article className="featured-card featured-card--book">*/}
+        {/*    <MediaImage*/}
+        {/*      mediaType="book"*/}
+        {/*      posterUrl={featuredMedia.book.poster_url}*/}
+        {/*      backdropUrl={featuredMedia.book.backdrop_url}*/}
+        {/*      variant="backdrop"*/}
+        {/*      alt={featuredMedia.book.title}*/}
+        {/*    />*/}
+        {/*  </article>*/}
+
+        {/*  <article className="featured-card featured-card--comic">*/}
+        {/*    <MediaImage*/}
+        {/*      mediaType="comic"*/}
+        {/*      posterUrl={featuredMedia.comic.poster_url}*/}
+        {/*      backdropUrl={featuredMedia.comic.backdrop_url}*/}
+        {/*      variant="backdrop"*/}
+        {/*      alt={featuredMedia.comic.title}*/}
+        {/*    />*/}
+        {/*  </article>*/}
+
+        {/*  <article className="featured-card featured-card--game">*/}
+        {/*    <MediaImage*/}
+        {/*      mediaType="game"*/}
+        {/*      posterUrl={featuredMedia.game.poster_url}*/}
+        {/*      backdropUrl={featuredMedia.game.backdrop_url}*/}
+        {/*      variant="backdrop"*/}
+        {/*      alt={featuredMedia.game.title}*/}
+        {/*    />*/}
+        {/*  </article>*/}
+        {/*</div>*/}
       </div>
-    </div>
+    </section>
   );
 }

@@ -62,6 +62,70 @@
   }
 
   &__content {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+      'movie tv comic'
+      'movie book game';
+    grid-auto-rows: clamp(180px, 18vw, 260px);
+    gap: 20px;
+    margin-top: 32px;
+  }
+}
 
+.featured-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 16px;
+
+  &--movie {
+    grid-area: movie;
+  }
+
+  &--tv {
+    grid-area: tv;
+  }
+
+  &--book {
+    grid-area: book;
+  }
+
+  &--comic {
+    grid-area: comic;
+  }
+
+  &--game {
+    grid-area: game;
+  }
+}
+
+// Tablet
+@media (max-width: 992px) {
+  .featured-section {
+    &__content {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-areas:
+        'movie tv'
+        'movie book'
+        'comic game';
+      grid-auto-rows: 220px;
+    }
+  }
+}
+
+// Mobile
+@media (max-width: 576px) {
+  .featured-section {
+    &__content {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        'movie'
+        'tv'
+        'book'
+        'comic'
+        'game';
+      grid-auto-rows: 240px;
+    }
   }
 }
